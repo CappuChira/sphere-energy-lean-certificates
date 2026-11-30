@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+title: "Zero-Mathlib Lean 4 Kernel Certificates for Spherical Energy Disproofs (C_182 in S^6 and N = 9, 10, 14 in S^2)"
+message: "If you use these formal certificates, verification scripts, or accompanying manuscripts, please cite this repository."
+type: software
+authors:
+  - name: "sphere-energy-lean-certificates Contributors"
+license: MIT
+version: "1.0.0"
+date-released: "2026-11-30"
+keywords:
+  - spherical codes
+  - universal optimality
+  - completely monotonic potentials
+  - discrete geometry
+  - Riesz energy
+  - Lean 4
+  - formal verification
+  - E7 root system
+  - tricapped triangular prism
+abstract: >-
+  Self-contained, zero-Mathlib Lean 4.36.0 kernel certificates, exact rational
+  Python verifiers, and arXiv-ready LaTeX manuscripts disproving:
+  (1) universal optimality of the 182-point spherical code C_182 = E_7 union E_7*
+  on S^6 under the single-term strictly completely monotonic potential
+  f(r) = (1 + r)^(-54); and
+  (2) universal dominance of the canonical one-parameter symmetry families on S^2
+  for N = 9 (D_{3h} tricapped triangular prism, staggered and eclipsed),
+  N = 10 (D_{4d}/D_{4h} bicapped square antiprism/prism), and
+  N = 14 (D_{6d}/D_{6h} bicapped hexagonal antiprism/prism).
